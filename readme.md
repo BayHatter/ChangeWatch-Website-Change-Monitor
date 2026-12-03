@@ -51,7 +51,7 @@ ChangeWatch is being made available for:
 Get ChangeWatch from your browser's official extension store:
 
 - **Chrome:** Coming Soon
-- **Firefox:** Coming Soon
+- **Firefox:** [Install from Firefox Store](https://addons.mozilla.org/en-GB/firefox/addon/changewatch-website-monitor/)
 - **Edge:** [Install from Microsoft Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/changewatch-%E2%80%93-website-cha/bggcdhfcaicceoeefepolfmglopcfijh)
 
 Store links will be added when the extensions are published.
